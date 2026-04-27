@@ -1,0 +1,2 @@
+# triage
+nurse medical triage
