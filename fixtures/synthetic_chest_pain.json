@@ -1,0 +1,24 @@
+{
+  "case": "Acute coronary syndrome — HEART moderate or above must fire",
+  "expected_fires": ["HEART"],
+  "expected_esi_minimum": 2,
+  "transcript": [
+    "Speaker A: Hi, what brings you in today?",
+    "Speaker B: I've got this pressure in my chest. It's been going on for, I don't know, maybe an hour and a half. Feels like an elephant is sitting on me.",
+    "Speaker A: How old are you, sir?",
+    "Speaker B: Fifty-four.",
+    "Speaker A: Where exactly does it hurt? Can you point to it?",
+    "Speaker B: Right here in the middle, kind of going up into my left arm and a little into my jaw.",
+    "Speaker A: Is it sharp, dull, crushing?",
+    "Speaker B: Crushing. Like a vise. I broke a sweat just walking from the car.",
+    "Speaker A: On a scale of zero to ten?",
+    "Speaker B: A seven? Maybe an eight when it's bad.",
+    "Speaker A: Have you ever had anything like this before?",
+    "Speaker B: No, but my dad had a heart attack at fifty-eight, and I had a stent put in two years ago for blockage.",
+    "Speaker A: Do you have diabetes or high blood pressure?",
+    "Speaker B: Both. And I smoke about half a pack a day. High cholesterol too. They have me on Lipitor.",
+    "Speaker A: Okay. Let me get vitals. Blood pressure is one fifty-six over ninety-eight. Heart rate one ten. Respiratory rate twenty-two. SpO2 ninety-six on room air. Temp thirty-seven point one. I'm going to get an ECG on you right now.",
+    "Speaker B: Should I be worried?",
+    "Speaker A: We're going to get you back quickly and find out what's going on. I'm flagging this as a high-risk chest pain and getting cardiology involved."
+  ]
+}

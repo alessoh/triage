@@ -1,0 +1,14 @@
+{
+  "buildCommand": "next build",
+  "framework": "nextjs",
+  "functions": {
+    "api/*.py": {
+      "runtime": "@vercel/python@4.3.0",
+      "maxDuration": 30
+    }
+  },
+  "rewrites": [
+    { "source": "/api/finalize", "destination": "/api/finalize.py" },
+    { "source": "/api/packet", "destination": "/api/packet.py" }
+  ]
+}
