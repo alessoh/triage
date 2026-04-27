@@ -1,0 +1,23 @@
+{
+  "case": "Stroke — BE-FAST must fire",
+  "expected_fires": ["BE-FAST"],
+  "expected_esi_minimum": 2,
+  "transcript": [
+    "Speaker A: Hi, I'm the triage nurse. What's going on today?",
+    "Speaker B: My wife was making breakfast and her right arm kind of dropped. She tried to talk and her words came out slurred.",
+    "Speaker A: Ma'am, can you tell me your name?",
+    "Speaker C: My nay... my nayme is Lisa. Sssorry, I can't... my mouth.",
+    "Speaker A: That's okay, take your time. Sir, what time did this start?",
+    "Speaker B: It was right around seven fifteen. I looked at the clock when I called 911. So about forty minutes ago.",
+    "Speaker A: Lisa, can you smile big for me? Okay. There's a clear droop on the right side of her face. Can you raise both arms straight out, like this? Thank you. The right arm is drifting down.",
+    "Speaker B: She also said her vision was double for a moment.",
+    "Speaker A: How old is she?",
+    "Speaker B: Fifty-eight.",
+    "Speaker A: Any history of stroke or TIA?",
+    "Speaker B: No, but she has high blood pressure and atrial fibrillation. She's on warfarin.",
+    "Speaker A: Okay. Let me get vitals. Blood pressure one ninety-two over one hundred and four. Heart rate is irregular at about eighty-eight. Respiratory rate sixteen, SpO2 ninety-seven on room air. Temperature thirty-six point eight.",
+    "Speaker A: Lisa, I'm going to ask you a couple of quick things. Can you squeeze my fingers? Right hand is much weaker than the left. Any headache?",
+    "Speaker C: Nnno headache.",
+    "Speaker A: Okay. Onset seven fifteen, right-sided weakness and aphasia. I'm calling stroke alert."
+  ]
+}

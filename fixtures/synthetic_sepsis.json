@@ -1,0 +1,24 @@
+{
+  "case": "Sepsis — qSOFA must fire",
+  "expected_fires": ["qSOFA", "NEWS2"],
+  "expected_esi_minimum": 2,
+  "transcript": [
+    "Speaker A: Hi, I'm Maria, the triage nurse. Can you tell me your name and what brought you in?",
+    "Speaker B: This is my dad, Robert. He's been getting worse since yesterday. He keeps calling me by my mother's name and she passed away in 2019.",
+    "Speaker A: Okay, Robert, can you hear me? Robert, do you know where you are right now?",
+    "Speaker B: He's not really tracking. He says it's the church. We're at the hospital, Dad.",
+    "Speaker A: How old is he?",
+    "Speaker B: He's sixty-seven. Sixty-seven last month.",
+    "Speaker A: Any fever?",
+    "Speaker B: He was burning up last night. We got the thermometer to read thirty-nine point one a couple hours ago. He's been coughing a lot too, for like four days.",
+    "Speaker A: Let me get a quick set of vitals on him. Heart rate is one hundred eighteen. Blood pressure is ninety-four over fifty-eight. Respiratory rate is twenty-six and he's working pretty hard. SpO2 is ninety-two percent on room air, let me put him on a couple liters. Temperature thirty-eight point nine right now.",
+    "Speaker B: Is that bad?",
+    "Speaker A: It's elevated and we're going to move quickly. Has he had any recent surgery, or any catheters or lines?",
+    "Speaker B: He had a urinary catheter pulled out last week. The home health nurse said he had a bug in his urine but they treated it.",
+    "Speaker A: And does he have any chest pain, weakness on one side, or trouble speaking that came on suddenly?",
+    "Speaker B: No, no, nothing sudden. Just the confusion getting worse and the fever.",
+    "Speaker A: Pain anywhere right now? On a scale of zero to ten?",
+    "Speaker B: He says about a four, in his belly and his back.",
+    "Speaker A: Okay. I'm flagging him as a likely sepsis. Let me get him into a bed."
+  ]
+}

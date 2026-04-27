@@ -1,0 +1,24 @@
+{
+  "case": "Low acuity — no high-risk score should fire",
+  "expected_fires": [],
+  "expected_esi_minimum": 4,
+  "transcript": [
+    "Speaker A: Hi, what brings you in tonight?",
+    "Speaker B: I rolled my ankle playing intramural soccer about two hours ago. Heard a pop. Can't really put weight on it.",
+    "Speaker A: Which side?",
+    "Speaker B: Right ankle.",
+    "Speaker A: Have you tried ice, elevation?",
+    "Speaker B: Yeah, ice in the car on the way over.",
+    "Speaker A: How old are you?",
+    "Speaker B: Twenty-two.",
+    "Speaker A: Any other injuries? Did you hit your head?",
+    "Speaker B: Nope. Just landed on the ankle weird.",
+    "Speaker A: Pain on a zero to ten scale?",
+    "Speaker B: When I move it, it's like a four.",
+    "Speaker A: Any numbness or tingling in the foot?",
+    "Speaker B: No, it just hurts when I twist it.",
+    "Speaker A: Past medical history? Any medications?",
+    "Speaker B: Nothing. Just allergies in the spring. I take Claritin sometimes.",
+    "Speaker A: Vitals look fine. Heart rate seventy-two, blood pressure one eighteen over seventy-six, respiratory rate fourteen, SpO2 ninety-nine on room air, temperature thirty-six point eight. Let's get x-rays of that ankle."
+  ]
+}
